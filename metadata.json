@@ -1,0 +1,6 @@
+{
+  "name": "PulseCanvas Studio",
+  "description": "Offline-first Android audiovisual production studio with real FFT/BPM audio analysis, multi-layer 2D/2.5D visualizers, audio-reactive mappings, beat-synced timeline, LAME MP3 320kbps & WAV export, and foreground MediaCodec video rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
